@@ -4,7 +4,7 @@ Sistem untuk mengklasifikasikan kondisi kulit dari citra menggunakan metode
 Convolutional Neural Network (CNN).
 
 ## Anggota Tim (Kelompok 5, Kelas R7Z)
-- Rika (20234350198)
+- Rika (202343501981)
 - Alidya Zafira Rahmadhani (202343501925)
 - Syahrani Chyntia Dewi (202343501973)
 
