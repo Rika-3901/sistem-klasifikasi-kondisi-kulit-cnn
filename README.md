@@ -15,7 +15,7 @@ Convolutional Neural Network (CNN).
 - Streamlit/Flask
 
 ## Struktur Folder
-- `data/`      : dataset (tidak di-upload jika ukurannya besar)
+- `data/`      : dataset
 - `notebooks/` : eksperimen & pelatihan model
 - `src/`       : kode program
 - `models/`    : model hasil pelatihan
